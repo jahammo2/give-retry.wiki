@@ -41,7 +41,6 @@ If you use the authentication modules, you should know that it's:
 - I found the _easiest_ way of using our modules is to:
 
   1. Include the components you need to use, such as `Register`, in your components. Pass `location` and `router` to the component.
-
 ```
         <div className="c-card__body">
           <h5 className="c-heading">sign up with email</h5>
@@ -53,7 +52,6 @@ If you use the authentication modules, you should know that it's:
           </RegisterModule>
         </div>
 ```
-
   2. Have the router use the component you created in `/src` (the one that's housing `RegisterModule`).
 
 ```
