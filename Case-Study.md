@@ -26,8 +26,8 @@ If you use Blaze, you should know that it's:
 It's worth noting that I may not be using this as intended. I need to speak with Greg to be sure. The purpose was to treat this as a node module where you just import what you need but _I_ can't get it to work in that manner.
 
 Positives:
+- **Will probably only take 1-2 days to get all of register, signIn, signOut, forgotPassword, and resetPassword working and styled in your app.**
 - Actions, reducers, and the store do not have to be modified at all.
-- Will probably only take 1-2 days to get all of register, signIn, signOut, forgotPassword, and resetPassword working and styled.
 - If you're okay with violating the "module" paradigm then using this should be really easy.
 
 Negatives:
