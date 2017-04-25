@@ -40,7 +40,7 @@ If you use the authentication modules, you should know that it's:
 - Not really working with `cloneElement`. So if you want to pass children into your authentication modules component, you can't use anything that needs props. I think this will change but I'm just not sure how to get it working right now.
 - I found the _easiest_ way of using our modules is to:
 
-1. Include the components you need to use, such as `Register`, in your components. Pass `location` and `router` to the component.
+1. Include the authentication modules components you need to use, such as `Register`, in your components. Pass `location` and `router` to the component.
 
 ```
         <div className="c-card__body">
