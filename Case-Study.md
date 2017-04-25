@@ -40,7 +40,7 @@ If you use the authentication modules, you should know that it's:
 - Not really working with `cloneElement`. So if you want to pass children into your authentication modules component, you can't use anything that needs props. I think this will change but I'm just not sure how to get it working right now.
 - I found the _easiest_ way of using our modules is to:
 
-1. Include the components you need to use, such as `Register`, in your components. Pass `location` and `router` to the component.
+  1. Include the components you need to use, such as `Register`, in your components. Pass `location` and `router` to the component.
 
 ```
         <div className="c-card__body">
@@ -54,7 +54,7 @@ If you use the authentication modules, you should know that it's:
         </div>
 ```
 
-2. Have the router use the component you created in `/src` (the one that's housing `RegisterModule`).
+  2. Have the router use the component you created in `/src` (the one that's housing `RegisterModule`).
 
 ```
 import Register from './components/authentication/Register';
@@ -64,4 +64,4 @@ import Register from './components/authentication/Register';
       <Route path="/register" component={Register} />
 ```
 
-3. Go into the `Register` component in `/modules` to style the fields and to change props that need passing.
+  3. Go into the `Register` component in `/modules` to style the fields and to change props that need passing.
