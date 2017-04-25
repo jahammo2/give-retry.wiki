@@ -64,4 +64,4 @@ import Register from './components/authentication/Register';
       <Route path="/register" component={Register} />
 ```
 
-3. Go into the `Register` component in `/modules` to style the fields and to change props that need passing.
+3. Go into the `Register` component in `/modules` to style the fields and to change params that will be passed to the actions.
