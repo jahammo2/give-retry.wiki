@@ -46,8 +46,8 @@ If you use the authentication modules, you should know that it's:
         <div className="c-card__body">
           <h5 className="c-heading">sign up with email</h5>
           <RegisterModule location={location} router={router}>
-            <div className="form-field">
-              <div className="form-field__title">Username</div>
+            <div className="c-form-field">
+              <div className="c-form-field__title">Username</div>
               <input name="user_name" type="text" />
             </div>
           </RegisterModule>
