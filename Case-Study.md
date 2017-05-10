@@ -17,7 +17,7 @@ Negatives:
 - Makes it somewhat confusing about naming components. For instance, if you have a heading you want to create, you can't call the class `.c-heading` because that's already taken by blaze. So your heading now has to take a different name.
 
 If you use Blaze, you should know that it's:
-- Organized differently. For instance, "utilities" is at level 5 in the CSS order. It also uses "utilities" in a different sense.
+- Organized differently. For instance, "utilities" is at level 5 in the CSS order. It also uses "utilities" in a different sense. In fact, you may not even want to use their utilities. Their use is very contradictory to the class naming we do at SB (has a very "mixin" feel).
 - An npm package. Install it and include `import 'blaze';` at the top of any component that uses its styles.
 - Difficult to grid out a column. If you need a column, you'll either have to write your own styles or refrain from using html tags such as `label`.
 
